@@ -4,6 +4,19 @@ Task 4 (Music Player) of the **CodeAlpha Frontend Development Internship**.
 
 A browser music player with a playlist. No music is bundled with the project: you add your own audio files, and they play locally in the browser without being uploaded anywhere.
 
+**Live demo:** https://farazjadoon100-maker.github.io/CodeAlpha_MusicPlayer/
+
+## Objectives
+
+The task set by CodeAlpha:
+
+- Create a music player interface using HTML and CSS
+- Use JavaScript to implement audio controls
+- Support Play, Pause, Next and Previous
+- Display song title, artist and audio duration
+- Implement a progress bar and volume control
+- Bonus: implement playlist functionality and autoplay
+
 ## Screenshots
 
 ![Music player before songs are added](screenshots/player-empty.png)
@@ -33,28 +46,35 @@ This repository contains **no music files**. The player has nothing to play unti
 - HTML5
 - CSS3 (Flexbox, Grid, media queries, transitions)
 - JavaScript (ES6, no libraries or frameworks)
+- [serve](https://www.npmjs.com/package/serve) as a local development server only
 
 ## Installation and setup
 
-There is nothing to install and no build step.
+You need [Node.js](https://nodejs.org/) (version 18 or newer) and [Git](https://git-scm.com/).
 
-1. Clone the repository:
+1. Clone the repository and open it in Visual Studio Code:
 
    ```bash
    git clone https://github.com/farazjadoon100-maker/CodeAlpha_MusicPlayer.git
+   cd CodeAlpha_MusicPlayer
+   code .
    ```
 
-2. Open the folder:
+2. Open the VS Code terminal (`` Ctrl + ` ``) and install the local web server:
 
    ```bash
-   cd CodeAlpha_MusicPlayer
+   npm install
    ```
 
-## How to run
+## How to run locally
 
-Open `index.html` in any modern browser (double-click it, or right-click and choose "Open with").
+```bash
+npm start
+```
 
-If you use VS Code, you can also right-click `index.html` and choose "Open with Live Server".
+Then open **http://localhost:3000** in your browser. Press `Ctrl + C` in the terminal to stop the server.
+
+The project is plain HTML, CSS and JavaScript, so it also works without the server: just open `index.html` in a browser.
 
 ## Adding music
 
@@ -73,6 +93,7 @@ Only add music you have the right to use.
 
 ```
 CodeAlpha_MusicPlayer/
+├── package.json    Local server script (npm start)
 ├── index.html      Player layout
 ├── style.css       Styling and responsive rules
 ├── script.js       Playlist, audio controls and file loading
